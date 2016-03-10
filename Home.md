@@ -3,7 +3,7 @@ The wiki documents in English both the current state of the `leitshow` code and 
 Goals
 -----
 
-The goal of the leitshow project can be summarized in two words: "synthetic synaesthesia."  We would like to map an input music signal to some visual output in a way that's not obvious but contains correlations and mutual information with the music that is surprising but intuitive to the human audience.
+The goal of the leitshow project can be summarized in two words: "synthetic synaesthesia."  We would like to map an input music signal to some visual output in a way that's not obvious but contains correlations and mutual information with the music.  We would like the output to be surprising and interesting but intuitive to human audience/participants.
 
 Constraints
 -----------
