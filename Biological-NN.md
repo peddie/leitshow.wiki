@@ -1,0 +1,8 @@
+Biological NN
+=============
+
+This idea is very experimental.  The rationale is that biologically accurate spiking neural networks can store information extremely densely: witness the example of a fully-connected network of 9 Izhikevich neurons being able to robustly fly a power-generating soft kite (Allister Furey, personal communication).  Perhaps this density is a good way to get complex, nonlinear features out of a music stream using only a microcontroller.
+
+The downside is that training such networks can be very expensive.  Unsupervised training can be performed with a biologically-inspired rule like [spike-timing dependent plasticity](https://en.wikipedia.org/wiki/Spike-timing-dependent_plasticity), but to make a reasonable feature mapper, I suspect some amount of supervised training will be needed.  This could be training against data or simply against some objective function on the outputs (e.g. statistical independence, power envelope that matches that of the input, etc.).  
+
+Supervised training of Izhikevich networks is harder than for deep RNNs of the Google/Stanford flavor; in general, each neuron has 4 parameters that determine its spiking dynamics, the weight matrix is often fully connected rather than organized into single-neuron layers, and the problem is comically nonconvex.  While we should be able to evaluate nets on GPUs (and possibly even do STDP on them), it's likely some kind of metaheuristic (like a GA) will be needed to do supervised learning, and this is much more expensive than e.g. stochastic gradient descent with unrolling for convolutional RNNs.
