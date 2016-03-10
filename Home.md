@@ -24,7 +24,7 @@ The leitshow takes information through three main stages: preprocessing/sampling
 
 ### Preprocessing
 
-In this stage, we convert raw audio data into a more digestible form for the feature mapper.  Typically we downsample from 44.1 kHz to reduce the cost of feature-mapping computations (we don't care about 15kHz signals in the audio for display purposes, and we don't have to output new feature signals faster than 100Hz (in reality, the PC code has a refresh rate of about 22Hz).  In the PC code, this stage is an FFT whose output is divided into some logarithmically-sized bins. The microcontroller code does the same signal processing job, but it uses a biquad filter bank to go directly from high-rate audio data into a binned frequency-domain power spectrum.
+In this stage, we convert raw audio data into a more digestible form for the feature mapper.  Typically we downsample from 44.1 kHz to reduce the cost of feature-mapping computations (we don't care about 15kHz signals in the audio for display purposes, and we don't have to output new feature signals faster than 100Hz.  In reality, the PC code has a refresh rate of about 22Hz).  In the PC code, this stage is an FFT whose output is divided into some logarithmically-sized bins. The microcontroller code does the same signal processing job, but it uses a biquad filter bank to go directly from high-rate audio data into a binned frequency-domain power spectrum.
 
 ### Feature mapping
 
