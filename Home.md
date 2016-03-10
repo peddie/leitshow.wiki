@@ -5,14 +5,14 @@ Current status
 
 [PC code](https://github.com/peddie/leitshow/wiki/PC-code)
 
-[Microcontroller (the boss-helmet) code](https://github.com/peddie/leitshow/wiki/Microcontroller-code]
+[Microcontroller (the boss-helmet) code](https://github.com/peddie/leitshow/wiki/Microcontroller-code)
 
 
 Future work
 -----------
 
-FastICA + filterbank
+[FastICA + filterbank](https://github.com/peddie/leitshow/wiki/FastICA)
 
-Deep NN
+[Deep NN](https://github.com/peddie/leitshow/wiki/Deep-NN)
 
-Biological NN
+[Biological NN](https://github.com/peddie/leitshow/wiki/Biological-NN)
