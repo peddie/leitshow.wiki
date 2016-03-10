@@ -24,7 +24,7 @@ The leitshow takes information through three main stages: preprocessing/sampling
 
 ### Preprocessing
 
-In this stage, we convert raw audio data into a more digestible form for the feature mapper.  Typically we downsample from 44.1 kHz to reduce the cost of feature-mapping computations (we don't care about 15kHz signals in the audio for display purposes, and we don't have to output new feature signals faster than 100Hz.  In reality, the PC code has a refresh rate of about 22Hz).  In the PC code, this stage is an FFT whose output is divided into some logarithmically-sized bins. The microcontroller code does the same signal processing job, but it uses a biquad filter bank to go directly from high-rate audio data into a binned frequency-domain power spectrum.
+In this stage, we convert raw audio data into a more digestible form for the feature mapper.  Typically we downsample from 44.1 kHz to reduce the cost of feature-mapping computations (we don't care about 15kHz signals in the audio for display purposes, and we don't have to output new feature signals faster than 100Hz.  In reality, the PC code has a refresh rate of about 22Hz).  In the PC code, this stage is an FFT whose output is divided into some logarithmically-sized bins. The microcontroller code does the same signal processing job, but it uses a biquad filter bank to go directly from high-rate audio data into a binned frequency-domain power spectrum.  This stage allows us to decouple the processing rates of the input audio and the feature mapper.
 
 ### Feature mapping
 
@@ -35,6 +35,8 @@ In the current code, this is done by a fairly ad-hoc set of filters that were im
 This stage takes a set of feature signals and maps them onto raw light outputs.  For example, with unified strips like at the Oasis and Grondel leitshows, there is just one output signal per color channel.  This stage would look different if we ever got some individually-addressable strips -- it's the part of the algorithm that's dependent on the display hardware.
 
 The main signal processing in this stage is a set of simple adaptive filters that normalizes the feature signals over long periods of time (>30s), so that each output displays roughly a target activity (on vs. off) level and a target strength (brightness) level.  These levels are per-channel, and they help achieve goals like "don't let the white channel blast for long periods, because it ruins people's night vision and drowns the other channels" and "give the red channel lots of dynamic range because of where it sits in the room."
+
+This stage can also *upsample* the feature outputs, for example with a first-order hold or a nicer filter, to maintain a smooth visual experience when the feature mapper can't supply new signals as fast as the display hardware refreshes.
 
 Current status
 --------------
