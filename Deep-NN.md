@@ -15,16 +15,17 @@ Literature
 
 Because we need to do causal processing of features, an RNN seems like the right approach.  There are examples in the literature of RNNs and autoencoders:
 
-http://www.mirlab.org/conference_papers/International_Conference/ICASSP%202014/papers/p4656-weninger.pdf
-https://web.stanford.edu/~awni/papers/drdae_chime2013_final.pdf
-http://yann.lecun.com/exdb/publis/pdf/rolfe-lecun-iclr-13.pdf
-http://arxiv.org/pdf/1412.6581v6.pdf
-http://papers.nips.cc/paper/5271-pre-training-of-recurrent-neural-networks-via-linear-autoencoders.pdf
+ - [DEEP RECURRENT DE-NOISING AUTO-ENCODER AND BLIND DE-REVERBERATION FOR REVERBERATED SPEECH RECOGNITION](http://www.mirlab.org/conference_papers/International_Conference/ICASSP%202014/papers/p4656-weninger.pdf)
+ - [RECURRENT NEURAL NETWORK FEATURE ENHANCEMENT: THE 2nd CHIME CHALLENGE](https://web.stanford.edu/~awni/papers/drdae_chime2013_final.pdf)
+ - [Discriminative Recurrent Sparse Auto-Encoders](http://yann.lecun.com/exdb/publis/pdf/rolfe-lecun-iclr-13.pdf) (by Jason Rolfe!)
+ - [VARIATIONAL RECURRENT AUTO-ENCODERS](http://arxiv.org/pdf/1412.6581v6.pdf)
+ - [Pre-training of Recurrent Neural Networks via Linear Autoencoders](http://papers.nips.cc/paper/5271-pre-training-of-recurrent-neural-networks-via-linear-autoencoders.pdf)
 
 Likewise for the case of LSTMs and autoencoders:
-https://www.researchgate.net/profile/Stefano_Squartini/publication/280244420_Non-Linear_Prediction_with_LSTM_Recurrent_Neural_Networks_for_Acoustic_Novelty_Detection/links/55af46da08ae98e661a6fefa.pdf
-http://www.cv-foundation.org/openaccess/content_iccv_2015/papers/Yang_Unsupervised_Extraction_of_ICCV_2015_paper.pdf
-http://arxiv.org/pdf/1506.01057.pdf
+
+ - [Non-Linear Prediction with LSTM Recurrent Neural Networks for Acoustic Novelty Detection](https://www.researchgate.net/profile/Stefano_Squartini/publication/280244420_Non-Linear_Prediction_with_LSTM_Recurrent_Neural_Networks_for_Acoustic_Novelty_Detection/links/55af46da08ae98e661a6fefa.pdf)
+ - [Unsupervised Extraction of Video Highlights Via Robust Recurrent Auto-encoders](http://www.cv-foundation.org/openaccess/content_iccv_2015/papers/Yang_Unsupervised_Extraction_of_ICCV_2015_paper.pdf)
+ - [A Hierarchical Neural Autoencoder for Paragraphs and Documents](http://arxiv.org/pdf/1506.01057.pdf)
 
 MIDI
 ----
